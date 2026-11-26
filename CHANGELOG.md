@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.4] - Unreleased
+
+### Fixed
+
+- **Rector**: Removed `ShortenElseIfRector` from the shared rule set
+  - Rector deprecated the rule (rectorphp/rector-src#8416) and removed it in 2.9, so with Rector 2.9+ installed the config failed to load and every pre-commit hook run failed with "Expected an existing class name"
+  - The rule has no replacement; Rector retired it because merging `else { if }` into `elseif` makes the code harder to read
+- **Rector**: `AddVoidReturnTypeWhereNoReturnRector` is referenced by its new `ClassLike` namespace, where Rector 2.8 moved it. The old name only resolved through an alias, which PHPStan couldn't see
+
+### Changed
+
+- Requires `rector/rector` `^2.8` (was `^2.3`), the first release with the rule's new namespace
+
 ## [1.0.3] - 2026-10-29
 
 ### Fixed

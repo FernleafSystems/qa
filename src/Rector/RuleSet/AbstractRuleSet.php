@@ -3,13 +3,12 @@
 namespace FernleafSystems\QA\Rector\RuleSet;
 
 use Rector\CodeQuality\Rector\FunctionLike\SimplifyUselessVariableRector;
-use Rector\CodeQuality\Rector\If_\ShortenElseIfRector;
 use Rector\DeadCode\Rector\Assign\RemoveUnusedVariableAssignRector;
 use Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPrivateMethodParameterRector;
 use Rector\DeadCode\Rector\ClassMethod\RemoveUnusedPrivateMethodRector;
 use Rector\DeadCode\Rector\Property\RemoveUnusedPrivatePropertyRector;
 use Rector\Php55\Rector\String_\StringClassNameToClassConstantRector;
-use Rector\TypeDeclaration\Rector\ClassMethod\AddVoidReturnTypeWhereNoReturnRector;
+use Rector\TypeDeclaration\Rector\ClassLike\AddVoidReturnTypeWhereNoReturnRector;
 use Rector\TypeDeclaration\Rector\Property\TypedPropertyFromStrictConstructorRector;
 
 abstract class AbstractRuleSet implements RuleSetInterface {
@@ -36,7 +35,6 @@ abstract class AbstractRuleSet implements RuleSetInterface {
 
 			// Code quality
 			SimplifyUselessVariableRector::class,
-			ShortenElseIfRector::class,
 		];
 	}
 

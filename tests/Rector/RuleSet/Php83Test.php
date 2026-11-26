@@ -4,7 +4,7 @@ namespace FernleafSystems\QA\Tests\Rector\RuleSet;
 
 use FernleafSystems\QA\Rector\RuleSet\Php83;
 use PHPUnit\Framework\TestCase;
-use Rector\TypeDeclaration\Rector\ClassMethod\AddVoidReturnTypeWhereNoReturnRector;
+use Rector\TypeDeclaration\Rector\ClassLike\AddVoidReturnTypeWhereNoReturnRector;
 
 final class Php83Test extends TestCase {
 	private Php83 $ruleSet;
